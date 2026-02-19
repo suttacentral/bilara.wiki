@@ -2,6 +2,8 @@ To be able to access, you will first need to establish credentials on the server
 
 # Restart Bilara
 
+There is no way to know if Bilara is working other than to test it on the front end. 
+
 ## Log into Bilara server
 0. Establish through user report that Bilara is not working.
 1. Log into the server
