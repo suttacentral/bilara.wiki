@@ -29,3 +29,7 @@ If you see the "pushing and pulling" screen, this means that the server is runni
 Then it takes a while for the server to start. You can watch it set up all existing translation projects one after another. 
 
 Then you will again see "pushing and pulling", and that is probably the point when Bilara is working again. Then you rejoice! :tada:
+
+## Exit the tmux session
+
+1. Press <kbd>Ctrl-b</kbd> then just <kbd>d</kbd> alone.
